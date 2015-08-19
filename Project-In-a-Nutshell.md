@@ -9,7 +9,7 @@ Components:
 
 Libraries / Platforms:
 - Indexing and Text Search: Solr (with Lucene) - Or just Lucene? TBD
-- Ontologies: UMLS (but not sure if this is the best for genes and proteins?). Ref for UMLS: http://www.nettab.org/2007/slides/Tutorial_Bodenreider.pdf
+- Ontologies: Scratch the UMLS, its too complex and they need people to register an account. I'd say let's try to find a bunch of owl and obo ontologies and use them for the POC.
 - Graph Database: Neo4j
 - Named Entity Recognition: We have to do some homework on this one.
 - Relationship Extraction: We have to do more homework on this one.
