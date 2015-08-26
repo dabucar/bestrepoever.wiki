@@ -13,7 +13,7 @@ NLP tools:
 * OpenNLP: [https://opennlp.apache.org/](https://opennlp.apache.org/)
 
 Search tools:
-* Elasticsearch: [https://www.elastic.co/guide/en/elasticsearch/reference/current/mapping-nested-type.html](https://www.elastic.co/guide/en/elasticsearch/reference/current/mapping-nested-type.html)
+* Elasticsearch: [https://www.elastic.co/products/elasticsearch](https://www.elastic.co/products/elasticsearch)
 * Lucene: [https://lucene.apache.org/](https://lucene.apache.org/)
 * Solr: [http://lucene.apache.org/solr/resources.html](http://lucene.apache.org/solr/resources.html)
 
