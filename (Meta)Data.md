@@ -2,7 +2,7 @@ Current set of metadata we plan to collect:
 * journal title ::: journal-title
     * issn (?) ::: issn
 * article title ::: article-title
-* authors ::: contrib contrib-type="author" > name > surname > given-names
+* authors ::: contrib contrib-type="author" > name > surname, given-names
     * affiliations ::: aff
 * publication date ::: pub-date
 
