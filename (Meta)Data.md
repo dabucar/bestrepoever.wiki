@@ -1,4 +1,4 @@
-Current set of metadata we plan to collect:
+Current set of metadata we plan to collect (and corresponding xml tags):
 * journal title ::: journal-title
     * issn (?) ::: issn
 * article title ::: article-title
