@@ -1,11 +1,14 @@
 Current set of metadata we plan to collect:
-* journal title
-    * issn (?)
-* article title
-* authors
-    * affiliations
-* publication date
+* journal title // <journal-title>
+    * issn (?) // <issn>
+* article title // <article-title>
+* authors // <contrib contrib-type="author"> : <name> : <surname> : <given-names>
+    * affiliations // <aff>
+* publication date // <pub-date>
 
 Data:
-* abstract tokenized into sentences
-* keywords and/or glossary (this is kind of in between the meta- and just data)
+* abstract tokenized into sentences // <abstract>
+(these are kind of in between the meta- and data)
+* keywords // <kwd>
+* glossary // <glossary> : <def-list> : <def-item> : <def>
+
