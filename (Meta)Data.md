@@ -8,6 +8,7 @@ Current set of metadata we plan to collect (and corresponding xml tags):
 
 Data:
 * abstract tokenized into sentences ::: abstract
+
 (these are kind of in between the meta- and data)
 * keywords ::: kwd-group > kwd
 * glossary ::: glossary > def-list > def-item > def
