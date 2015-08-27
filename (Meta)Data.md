@@ -8,4 +8,4 @@ Current set of metadata we plan to collect:
 
 Data:
 * abstract tokenized into sentences
-* keywords (this is kind of in between the meta- and just data)
+* keywords and/or glossary (this is kind of in between the meta- and just data)
